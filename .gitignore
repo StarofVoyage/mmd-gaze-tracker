@@ -1,0 +1,33 @@
+# 依赖（仓库保留 package-lock.json 以便复现安装）
+node_modules/
+
+# 构建产物
+gaze_tool_bundle.mjs
+*.bundle.mjs
+dist/
+
+# 模型与动作文件（版权内容，不公开）
+*.pmx
+*.pmd
+*.vmd
+*.pmm
+*.emm
+*.wav
+*.mp3
+
+# 媒体
+*.png
+*.jpg
+*.avi
+*.mp4
+!docs/**/*.png
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
