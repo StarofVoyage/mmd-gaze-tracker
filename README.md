@@ -67,6 +67,10 @@ VMD 没有 "look-at" 通道：骨骼关键帧只存位置、旋转和插值，�
 
 ## 安装
 
+不想装依赖的话，直接到 [Releases](https://github.com/StarofVoyage/mmd-gaze-tracker/releases) 下载 `gaze_tool_bundle.mjs`（单文件，依赖已打包），只需要 Node.js 18+。
+
+从源码构建：
+
 ```bash
 npm install
 npm run build
