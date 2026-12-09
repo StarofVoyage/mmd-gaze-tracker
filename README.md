@@ -9,6 +9,8 @@ A batch tool that bakes an eye-bone-only VMD so a PMX model looks at a static po
 - 角度上限（避免眼球转得不像人）
 - 角速度阻尼（快速转头时眼球有滞后感，而不是瞬间对齐）
 
+![demo](docs/demo.gif)
+
 ---
 
 ## ⚠️ 使用前必读

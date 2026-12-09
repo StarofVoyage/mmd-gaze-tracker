@@ -18,9 +18,11 @@ dist/
 # 媒体
 *.png
 *.jpg
+*.gif
 *.avi
 *.mp4
 !docs/**/*.png
+!docs/**/*.gif
 
 # 系统
 .DS_Store
